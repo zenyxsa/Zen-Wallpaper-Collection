@@ -1,0 +1,36 @@
+# OS metadata and thumbnails
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.lnk
+
+# Temporary downloads and archives
+*.part
+*.crdownload
+*.download
+*.tmp
+*.bak
+*.swp
+*~
+
+# Editor / local tooling
+.idea/
+.vscode/
+*.code-workspace
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+secrets/
+secrets.json
+*_secret.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
